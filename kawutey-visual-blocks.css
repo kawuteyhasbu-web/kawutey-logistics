@@ -1,0 +1,106 @@
+/* KAWUTEY LOGISTICS — VISUAL BLOCKS 1–3
+   Presentation-only layer. Existing portal IDs, forms, handlers and API behaviour are untouched. */
+:root{--kl-navy:#082b68;--kl-deep:#041a43;--kl-blue:#1258ad;--kl-orange:#ff7900;--kl-ink:#102b55;--kl-muted:#667991;--kl-line:#dce6f2;--kl-paper:#fff;--kl-canvas:#f1f5fb}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(180deg,#edf3fb 0%,#f7f9fc 52%,#edf2f9 100%);color:var(--kl-ink)}
+.container{max-width:1440px;padding:24px clamp(14px,3vw,42px) 48px}
+.container>header{position:relative;overflow:hidden;min-height:82px;padding:13px clamp(16px,3vw,34px);border:1px solid #dce7f5;border-radius:0 0 28px 28px;background:linear-gradient(105deg,#fff 0%,#fff 48%,#edf4ff 100%);box-shadow:0 12px 32px rgba(4,26,67,.09)}
+.container>header:after{content:"";position:absolute;right:-5%;top:-82px;width:38%;height:170px;border-radius:0 0 0 100%;background:linear-gradient(120deg,rgba(10,54,132,.11),rgba(255,121,0,.08));pointer-events:none}
+.logo-area{position:relative;z-index:1;gap:15px}.logo-area img{height:62px;max-width:190px;object-fit:contain}.logo-text h1{font-size:clamp(1.2rem,2vw,1.65rem);letter-spacing:-.045em}.logo-text span{font-size:.68rem;letter-spacing:.13em;color:var(--kl-orange)}
+.header-right{position:relative;z-index:1;color:#536986;font-weight:650}.header-right strong{color:var(--kl-navy);font-size:.95rem}
+.tabs{display:flex;gap:7px;align-items:center;justify-content:center;margin:15px 0 24px;padding:10px;border:1px solid #e1e9f4;border-radius:18px;background:rgba(255,255,255,.92);box-shadow:0 8px 22px rgba(8,43,104,.06);backdrop-filter:blur(16px)}
+.tab-btn{min-height:44px;padding:11px 17px;border-radius:12px;font-size:.88rem;white-space:nowrap}
+.tab-btn.active{background:linear-gradient(110deg,#082b68,#1258ad);box-shadow:0 7px 16px rgba(8,43,104,.2)}
+.section{scroll-margin-top:24px}
+.kl-hero{min-height:500px;grid-template-columns:1.04fr .96fr;border-radius:28px;background:radial-gradient(ellipse at 82% 16%,rgba(47,137,255,.6),transparent 36%),linear-gradient(120deg,#031941 0%,#082b68 54%,#0754a8 100%);box-shadow:0 22px 50px rgba(4,26,67,.23)}
+.kl-hero:before{content:"";position:absolute;inset:auto -5% -52% 36%;height:78%;transform:rotate(-12deg);border-top:3px solid rgba(255,121,0,.9);border-radius:50%;box-shadow:0 -24px 0 rgba(255,255,255,.08),0 -48px 0 rgba(255,255,255,.05);pointer-events:none}
+.kl-hero-copy{padding:clamp(38px,5vw,72px);max-width:760px}
+.kl-eyebrow{display:inline-flex;padding:8px 13px;border:1px solid rgba(255,255,255,.22);border-radius:99px;background:rgba(255,255,255,.09);letter-spacing:.16em}
+.kl-hero h2{font-size:clamp(3.1rem,6vw,5.8rem);line-height:.98;letter-spacing:-.075em;text-wrap:balance}
+.kl-hero h2 span{color:#ff8a00}
+.kl-slogan{font-size:clamp(1.15rem,2vw,1.55rem);letter-spacing:-.025em}
+.kl-hero-description{max-width:520px;font-size:1.08rem;line-height:1.75}
+.kl-hero-actions{gap:12px}.kl-hero-actions .btn{min-height:50px;padding:14px 23px}
+.kl-hero-art{min-height:420px;background:radial-gradient(circle at 55% 45%,rgba(255,255,255,.13),transparent 52%),linear-gradient(145deg,rgba(12,79,163,.15),rgba(1,15,43,.3))}
+.kl-art-orbit{width:min(390px,72%);border:2px solid rgba(255,255,255,.3);box-shadow:0 0 0 28px rgba(255,255,255,.045),0 0 0 65px rgba(255,255,255,.025),0 0 90px rgba(70,150,255,.3)}
+.kl-art-card{left:10%;right:10%;top:25%;padding:30px 22px;border-radius:25px;background:linear-gradient(140deg,rgba(255,255,255,.24),rgba(255,255,255,.08));border:1px solid rgba(255,255,255,.4)}
+.kl-art-mark{width:100px;height:100px;font-size:2.8rem;color:var(--kl-navy);border:4px solid var(--kl-orange)}
+.kl-art-bubble{font-size:.86rem;padding:12px 18px}
+.kl-trust-strip{margin:18px 0 58px;padding:20px 10px;border-radius:20px;box-shadow:0 12px 30px rgba(8,43,104,.07)}
+.kl-trust-strip>div{padding:10px 20px}
+.kl-highlight-icon{width:42px;height:42px;border-radius:14px;font-size:1.35rem}
+.kl-trust-strip strong{font-size:.94rem}.kl-trust-strip small{font-size:.77rem}
+.kl-section-heading{margin-bottom:28px}.kl-section-heading h2{font-size:clamp(1.9rem,3.5vw,2.7rem)}
+.kl-audience{padding-bottom:54px}.kl-audience-grid{gap:22px}
+.kl-audience-card{min-height:300px;padding:clamp(24px,3vw,38px);border-radius:24px;box-shadow:0 13px 32px rgba(8,43,104,.07)}
+.kl-audience-card h3{font-size:1.7rem}.kl-audience-card p{line-height:1.7}
+.kl-card-icon{width:56px;height:56px;border-radius:17px}
+.kl-bottom-cta{padding:30px 36px;border-radius:23px;box-shadow:0 16px 34px rgba(8,43,104,.16)}
+.kl-footer{padding:30px 5px 12px;border-top:1px solid #dce6f2}
+.card{border-radius:20px;border-color:#e0e8f3;box-shadow:0 10px 28px rgba(8,43,104,.065)}
+h2,h3{letter-spacing:-.025em}
+.btn{min-height:44px}
+.btn-accent{background:linear-gradient(105deg,#ff8b16,#ff6500);box-shadow:0 8px 18px rgba(255,112,0,.2)}
+.btn-primary{background:linear-gradient(110deg,#082b68,#1258ad)}
+/* Vendor and rider portal workspaces */
+#vendorAuthCard,#riderAuthCard{max-width:960px;border:1px solid #dce6f2;border-radius:26px;background:linear-gradient(145deg,#fff,#f7faff);box-shadow:0 18px 42px rgba(8,43,104,.1)}
+#vendorAuthCard>h2,#riderAuthCard>h2{font-size:clamp(1.7rem,3vw,2.25rem);color:var(--kl-navy)}
+#vendorDashboard,#riderDashboard{position:relative;min-width:0;padding:clamp(15px,2vw,26px);border:1px solid #dce6f2;border-radius:26px;background:linear-gradient(180deg,#fff 0%,#f8faff 100%);box-shadow:0 18px 42px rgba(8,43,104,.085)}
+#vendorDashboard>h3,#riderDashboard>h3{font-size:clamp(1.5rem,2.5vw,2rem);color:var(--kl-navy)}
+#vendorDashboard>p,#riderDashboard>p{color:#657992;line-height:1.65}
+#vendorDashboard>.btn,#riderDashboard>.btn{min-height:46px}
+#vendorDashboard .dashboard-panel,#riderDashboard .dashboard-panel{border-radius:19px!important;border:1px solid #dbe5f2!important;box-shadow:0 9px 24px rgba(8,43,104,.055)!important;background:#fff}
+.dashboard-panel-toggle{min-height:62px;padding:17px 21px!important;font-size:.98rem!important}
+.dashboard-panel-icon{width:34px;height:34px;background:#fff0e3}
+.dashboard-panel-content{padding:clamp(15px,2vw,23px)!important}
+#vendorDashboard .pickup-item,#vendorDashboard .assignment-item,#riderDashboard .pickup-item,#riderDashboard .assignment-item{padding:17px;border-radius:16px;background:#f8faff;border:1px solid #dce6f2}
+#riderDashboard>.wallet-box{padding:clamp(22px,3vw,34px);border-radius:23px;background:radial-gradient(circle at 88% 5%,rgba(255,255,255,.18),transparent 30%),linear-gradient(125deg,#041b49,#0b3b87 65%,#1261b4);box-shadow:0 18px 38px rgba(8,43,104,.2)}
+#riderDashboard>.wallet-box h3{color:#fff;font-size:1.2rem}
+#riderDashboard>.wallet-box .balance{font-size:clamp(2.2rem,5vw,3.3rem);letter-spacing:-.05em}
+#riderDashboard .wallet-stats{gap:12px}
+#riderDashboard .stat-box{min-height:82px;border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.1);backdrop-filter:blur(10px)}
+#riderDashboard .stat-box .value{font-size:1.35rem}
+#riderDashboard .wallet-box .btn{min-height:45px}
+#vendorDashboard input,#vendorDashboard select,#vendorDashboard textarea,#riderDashboard input,#riderDashboard select,#riderDashboard textarea{min-height:45px;border-radius:11px}
+#vendorDashboard .rider-card{padding:17px;border-radius:17px;background:#fff;box-shadow:0 6px 18px rgba(8,43,104,.05)}
+/* Responsive phone-native presentation: stacked cards, thumb-sized actions, fixed portal navigation */
+@media(max-width:760px){
+ .container{padding:10px 10px 92px}
+ .container>header{min-height:70px;padding:11px 13px;border-radius:0 0 20px 20px;gap:8px}
+ .logo-area{gap:9px}.logo-area img{height:48px;max-width:135px}.logo-text h1{font-size:1.08rem}.logo-text span{font-size:.56rem}
+ .header-right{font-size:.72rem}
+ .tabs{position:fixed!important;left:9px;right:9px;bottom:max(8px,env(safe-area-inset-bottom));top:auto!important;z-index:1000;display:flex;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;gap:6px;margin:0;padding:7px;border:1px solid #dbe5f2;border-radius:18px;background:rgba(255,255,255,.97);box-shadow:0 12px 34px rgba(4,26,67,.2);scrollbar-width:none}
+ .tabs::-webkit-scrollbar{display:none}
+ .tab-btn{flex:0 0 auto;min-height:44px;padding:10px 13px;border-radius:12px;font-size:.78rem}
+ .kl-hero{grid-template-columns:1fr;min-height:0;border-radius:22px}
+ .kl-hero-copy{padding:30px 22px 18px}
+ .kl-hero h2{font-size:clamp(2.65rem,12vw,3.8rem)}
+ .kl-hero-description{font-size:.93rem}
+ .kl-hero-art{min-height:240px}
+ .kl-art-card{left:19%;right:19%;top:15%;padding:17px}
+ .kl-art-mark{width:70px;height:70px;font-size:2rem}
+ .kl-trust-strip{grid-template-columns:1fr 1fr;margin:12px 0 34px;padding:10px 4px}
+ .kl-trust-strip>div{padding:12px 8px;grid-template-columns:30px 1fr}
+ .kl-trust-strip>div:nth-child(2){border-right:0}
+ .kl-trust-strip>div:nth-child(-n+2){border-bottom:1px solid #e5ebf4}
+ .kl-trust-strip>div:nth-child(n+3){padding-top:12px}
+ .kl-highlight-icon{width:28px;height:28px;font-size:1rem;border-radius:9px}
+ .kl-trust-strip strong{font-size:.76rem}.kl-trust-strip small{font-size:.65rem}
+ .kl-audience-grid{grid-template-columns:1fr;gap:13px}
+ .kl-audience-card{min-height:0;padding:21px;border-radius:18px}
+ .kl-audience-card h3{font-size:1.35rem}
+ .kl-bottom-cta{padding:21px;border-radius:18px}
+ .kl-footer{grid-template-columns:1fr;gap:13px}
+ #vendorAuthCard,#riderAuthCard{margin:10px 0 20px;padding:19px 14px;border-radius:19px}
+ #vendorDashboard,#riderDashboard{padding:12px;border-radius:20px}
+ #vendorDashboard .dashboard-panel,#riderDashboard .dashboard-panel{border-radius:16px!important}
+ .dashboard-panel-toggle{min-height:56px;padding:14px!important}
+ .dashboard-panel-content{padding:13px!important}
+ #riderDashboard>.wallet-box{padding:19px 15px;border-radius:18px}
+ #riderDashboard .wallet-stats{grid-template-columns:1fr 1fr;gap:8px}
+ #riderDashboard .stat-box{min-height:72px;padding:10px 7px}
+ #riderDashboard .stat-box .value{font-size:1.1rem}
+ #vendorDashboard .btn,#riderDashboard .btn{min-height:46px;margin:4px 5px 6px 0}
+ #vendorDashboard .history-item,#riderDashboard .history-item{align-items:flex-start;flex-direction:column;gap:5px}
+}
+@media(max-width:390px){.header-right{display:none}.tab-btn{padding:9px 11px;font-size:.74rem}.kl-hero-copy{padding:25px 17px 14px}#vendorDashboard,#riderDashboard{padding:9px}}
