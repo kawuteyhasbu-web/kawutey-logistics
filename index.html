@@ -5110,6 +5110,53 @@ table{max-width:100%}
 }
 </style>
 
+
+<style id="kl-vendor-premium-visual-block-2">
+/* BLOCK 2 — Vendor workspace uplift. Existing pickup forms, account controls and IDs are preserved. */
+#vendor{--kl-navy:#082b68;--kl-orange:#ff7900;--kl-ink:#142b4d;--kl-muted:#667891;--kl-line:#e3eaf3;max-width:1180px;margin:0 auto;padding:clamp(12px,2.5vw,28px);color:var(--kl-ink)}
+#vendor #vendorAuthCard{padding:clamp(22px,4vw,42px);border:1px solid var(--kl-line);border-radius:25px;background:radial-gradient(circle at 95% 3%,rgba(255,121,0,.1),transparent 26%),linear-gradient(145deg,#fff,#f5f8fd);box-shadow:0 18px 55px rgba(8,43,104,.08)}
+#vendor #vendorAuthCard>h2{font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.18;letter-spacing:-.035em;color:var(--kl-navy);margin:0 0 24px}
+#vendor #vendorAuthCard>h2:after{content:"";display:block;width:66px;height:5px;border-radius:9px;background:var(--kl-orange);margin-top:16px}
+#vendor #vendorRegSection,#vendor #vendorLoginSection{padding:clamp(18px,3vw,30px);border:1px solid var(--kl-line);border-radius:19px;background:#fff;box-shadow:0 8px 24px rgba(8,43,104,.045)}
+#vendor #vendorRegSection h3,#vendor #vendorLoginSection h3{margin:0 0 18px;color:var(--kl-navy);font-size:1.25rem;font-weight:900}
+#vendor #vendorRegForm,#vendor #vendorLoginForm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px}
+#vendor #vendorRegForm .form-group,#vendor #vendorLoginForm .form-group{min-width:0;margin:0;display:flex;flex-direction:column;gap:7px}
+#vendor #vendorRegForm label,#vendor #vendorLoginForm label{font-size:.83rem;font-weight:850;color:#344b69}
+#vendor #vendorRegForm input,#vendor #vendorRegForm textarea,#vendor #vendorLoginForm input{width:100%;min-height:49px;padding:12px 14px;box-sizing:border-box;border:1px solid #d8e2ee;border-radius:12px;background:#fbfdff;color:var(--kl-ink);font:inherit}
+#vendor #vendorRegForm input:focus,#vendor #vendorRegForm textarea:focus,#vendor #vendorLoginForm input:focus{outline:3px solid rgba(255,121,0,.14);border-color:var(--kl-orange)}
+#vendor #vendorRegForm .form-group:has(#v-location),#vendor #vendorRegForm>button[type=submit],#vendor #vendorLoginForm>button[type=submit]{grid-column:1/-1}
+#vendor #vendorRegForm>button[type=submit],#vendor #vendorLoginForm>button[type=submit]{min-height:51px;border-radius:13px;font-weight:900}
+#vendor #vendorRegSection a,#vendor #vendorLoginSection a{color:var(--kl-orange)!important;font-weight:850!important;text-decoration:none}
+#vendor #vendorDashboard{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+#vendor #vendorDashboard>h3,#vendor #vendorDashboard>#vendorBusinessDisplay,#vendor #vendorDashboard>p:first-of-type{grid-column:1/-1}
+#vendor #vendorDashboard>h3{margin:0;padding:25px 28px 0;border-radius:22px 22px 0 0;background:linear-gradient(118deg,#061b42,#0d3b7b);color:#fff;font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:950;letter-spacing:-.03em}
+#vendor #vendorDashboard>#vendorBusinessDisplay{margin:0;padding:0 28px 8px;background:#0d3b7b;color:#dce9fa!important}
+#vendor #vendorDashboard>p:first-of-type{margin:0;padding:0 28px 23px;border-radius:0 0 22px 22px;background:#0d3b7b;color:#e4edfa!important}
+#vendor #vendorDashboard>button{min-height:49px;padding:12px 18px;border-radius:12px;font-weight:900}
+#vendor #vendorDashboard>#pickupFormArea{grid-column:1/-1;padding:22px;border:1px solid var(--kl-line)!important;border-radius:18px;background:#fff;box-shadow:0 10px 28px rgba(8,43,104,.05)}
+#vendor #vendorDashboard>#pickupFormArea h4{margin:0 0 16px;color:var(--kl-navy);font-size:1.15rem;font-weight:900}
+#vendor #vendorDashboard>#pickupFormArea .form-group{display:flex;flex-direction:column;gap:7px;margin:0 0 14px}
+#vendor #vendorDashboard>#pickupFormArea label{font-size:.84rem;font-weight:850;color:#344b69}
+#vendor #vendorDashboard>#pickupFormArea input,#vendor #vendorDashboard>#pickupFormArea textarea,#vendor #vendorDashboard>#pickupFormArea select{width:100%;max-width:100%;min-height:48px;padding:12px 14px;box-sizing:border-box;border:1px solid #d8e2ee;border-radius:12px;background:#fbfdff;color:var(--kl-ink);font:inherit}
+#vendor #vendorDashboard>#pickupFormArea button{min-height:46px;border-radius:12px;font-weight:900}
+#vendor #vendorDashboard>#pickupHistory{grid-column:1/-1;min-width:0}
+#vendor #vendorDashboard>#pickupHistory>*{padding:16px!important;margin:0 0 12px!important;border:1px solid var(--kl-line)!important;border-radius:15px!important;background:#fff!important;box-shadow:0 6px 18px rgba(8,43,104,.045)}
+#vendor .alert{border-radius:12px;line-height:1.55}
+@media(max-width:760px){
+ #vendor{padding:9px}
+ #vendor #vendorAuthCard{padding:18px 13px;border-radius:19px}
+ #vendor #vendorRegForm,#vendor #vendorLoginForm{grid-template-columns:1fr;gap:13px}
+ #vendor #vendorRegForm .form-group:has(#v-location),#vendor #vendorRegForm>button[type=submit],#vendor #vendorLoginForm>button[type=submit]{grid-column:1}
+ #vendor #vendorDashboard{grid-template-columns:1fr;gap:12px}
+ #vendor #vendorDashboard>h3,#vendor #vendorDashboard>#vendorBusinessDisplay,#vendor #vendorDashboard>p:first-of-type,#vendor #vendorDashboard>#pickupFormArea,#vendor #vendorDashboard>#pickupHistory{grid-column:1}
+ #vendor #vendorDashboard>h3{padding:21px 17px 0}
+ #vendor #vendorDashboard>#vendorBusinessDisplay{padding:0 17px 8px}
+ #vendor #vendorDashboard>p:first-of-type{padding:0 17px 18px}
+ #vendor #vendorDashboard>button{width:100%}
+ #vendor #vendorDashboard>#pickupFormArea{padding:16px 13px}
+}
+</style>
+
 </head>
 <body>
   <div class="container">
