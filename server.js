@@ -43,8 +43,7 @@ app.use(cors({ origin: allowedOrigins, credentials: true }));
 app.use((req, res, next) => {
   if (["POST", "PUT", "PATCH", "DELETE"].includes(req.method) && req.path !== "/api/payments/paystack/webhook") {
     const origin = req.get("Origin");
-    const sameOriginOneTimeSetup = req.path === "/api/one-time-account-setup" && origin === `${req.protocol}://${req.get("host")}`;
-    if (!origin || (!allowedOrigins.includes(origin) && !sameOriginOneTimeSetup)) return res.status(403).json({ error: "Request origin is not allowed." });
+    if (!origin || !allowedOrigins.includes(origin)) return res.status(403).json({ error: "Request origin is not allowed." });
   }
   next();
 });
@@ -129,82 +128,6 @@ app.get("/api/health", asyncRoute(async (req, res) => {
 }));
 
 
-
-const ONE_TIME_SETUP_PATH = "/account-setup-_KbXnuIzQF53pkwvzrHgduqD";
-const ONE_TIME_SETUP_EMAILS = {
-  admin: "hamzamuhammad799@gmail.com",
-  rider: "demahe4656@bcough.com",
-  vendor: "sexayap772@bcough.com"
-};
-app.get(ONE_TIME_SETUP_PATH, asyncRoute(async (req, res) => {
-  const state = await pool.query("SELECT consumed_at FROM one_time_account_setup WHERE id=1");
-  if (!state.rowCount || state.rows[0].consumed_at) return res.status(410).send("This one-time account setup has permanently expired.");
-  res.set({ "Cache-Control": "no-store", "Referrer-Policy": "no-referrer", "X-Robots-Tag": "noindex, nofollow" });
-  res.sendFile(path.join(__dirname, "temporary-account-setup.html"));
-}));
-app.post("/api/one-time-account-setup", asyncRoute(async (req, res) => {
-  const setupToken = req.get("X-Setup-Token") || "";
-  const configuredToken = process.env.KL_ONE_TIME_ACCOUNT_SETUP_TOKEN || "";
-  if (configuredToken.length < 40 || !setupToken || setupToken.length > 256) return res.status(410).json({ error: "This one-time setup is unavailable." });
-  const suppliedHash = crypto.createHash("sha256").update(setupToken).digest();
-  const configuredHash = crypto.createHash("sha256").update(configuredToken).digest();
-  if (!crypto.timingSafeEqual(suppliedHash, configuredHash)) return res.status(403).json({ error: "The one-time setup authorization is invalid." });
-  const passwords = req.body || {};
-  const adminPassword = passwords.adminPassword, riderPassword = passwords.riderPassword, vendorPassword = passwords.vendorPassword;
-  for (const value of [adminPassword, riderPassword, vendorPassword]) {
-    if (typeof value !== "string" || value.length < 10 || Buffer.byteLength(value, "utf8") > 72) return res.status(400).json({ error: "Each password must be at least 10 characters and no more than 72 bytes." });
-  }
-  if (adminPassword.length < 14) return res.status(400).json({ error: "The administrator password must be at least 14 characters." });
-  const client = await pool.connect();
-  try {
-    await client.query("BEGIN");
-    await client.query("SELECT pg_advisory_xact_lock($1)", [ADMIN_LOCK_ID]);
-    const state = await client.query("SELECT token_hash,consumed_at FROM one_time_account_setup WHERE id=1 FOR UPDATE");
-    if (!state.rowCount || state.rows[0].consumed_at) {
-      await client.query("ROLLBACK");
-      return res.status(410).json({ error: "This one-time setup has already been used and is permanently closed." });
-    }
-    const expectedTokenHash = crypto.createHash("sha256").update(configuredToken).digest("hex");
-    if (state.rows[0].token_hash !== expectedTokenHash) {
-      await client.query("ROLLBACK");
-      return res.status(403).json({ error: "The one-time setup authorization is no longer valid." });
-    }
-    const adminCount = await client.query("SELECT COUNT(*)::int AS total FROM users WHERE role='admin'");
-    if (adminCount.rows[0].total >= ADMIN_LIMIT) throw Object.assign(new Error("The administrator account limit has been reached."), { status: 409 });
-    const existing = await client.query("SELECT email FROM users WHERE email=ANY($1::text[])", [[ONE_TIME_SETUP_EMAILS.admin,ONE_TIME_SETUP_EMAILS.rider,ONE_TIME_SETUP_EMAILS.vendor]]);
-    if (existing.rowCount) throw Object.assign(new Error("At least one of the three email addresses already has an account. No accounts were created."), { status: 409 });
-    const adminHash = await bcrypt.hash(adminPassword, 12);
-    const riderHash = await bcrypt.hash(riderPassword, 12);
-    const vendorHash = await bcrypt.hash(vendorPassword, 12);
-    await client.query(
-      "INSERT INTO users(full_name,email,phone,password_hash,role,status) VALUES($1,$2,$3,$4,'admin','active')",
-      ["Kawutey Administrator",ONE_TIME_SETUP_EMAILS.admin,"ADMIN-CONTACT-"+crypto.randomUUID(),adminHash]
-    );
-    await client.query(
-      "INSERT INTO users(full_name,email,phone,password_hash,role,status) VALUES($1,$2,$3,$4,'vendor','active')",
-      ["Vendor account",ONE_TIME_SETUP_EMAILS.vendor,"NOT-PROVIDED",vendorHash]
-    );
-    const rider = await client.query(
-      "INSERT INTO users(full_name,email,phone,password_hash,role,status) VALUES($1,$2,$3,$4,'rider','pending') RETURNING id",
-      ["Rider account",ONE_TIME_SETUP_EMAILS.rider,"NOT-PROVIDED",riderHash]
-    );
-    const riderCode = "KW-RD-" + String(rider.rows[0].id).padStart(4, "0");
-    await client.query("INSERT INTO rider_profiles(user_id,rider_code) VALUES($1,$2)", [rider.rows[0].id,riderCode]);
-    await client.query("INSERT INTO wallets(rider_id) VALUES($1)", [rider.rows[0].id]);
-    await client.query("UPDATE one_time_account_setup SET consumed_at=NOW() WHERE id=1");
-    await client.query("COMMIT");
-    res.set("Cache-Control", "no-store");
-    res.status(201).json({ message: "All three permanent accounts were created. This one-time setup is now permanently closed.", accounts: [
-      { email: ONE_TIME_SETUP_EMAILS.admin, role: "admin", status: "active" },
-      { email: ONE_TIME_SETUP_EMAILS.vendor, role: "vendor", status: "active" },
-      { email: ONE_TIME_SETUP_EMAILS.rider, role: "rider", status: "pending" }
-    ] });
-  } catch (error) {
-    await client.query("ROLLBACK").catch(() => {});
-    if (error.code === "23505") return res.status(409).json({ error: "An account with one of these email addresses already exists. No partial account creation was kept." });
-    throw error;
-  } finally { client.release(); }
-}));
 
 app.post("/api/admin/register", adminRegisterLimiter, asyncRoute(async (req, res) => {
   const configuredCode = process.env.ADMIN_INVITATION_CODE || "";
@@ -1352,11 +1275,6 @@ app.use((err, req, res, next) => {
 async function startServer() {
   try {
     await pool.query("SELECT 1");
-    await pool.query("CREATE TABLE IF NOT EXISTS one_time_account_setup (id SMALLINT PRIMARY KEY CHECK(id=1), token_hash TEXT NOT NULL, consumed_at TIMESTAMPTZ)");
-    if (process.env.KL_ONE_TIME_ACCOUNT_SETUP_TOKEN) {
-      const setupHash = crypto.createHash("sha256").update(process.env.KL_ONE_TIME_ACCOUNT_SETUP_TOKEN).digest("hex");
-      await pool.query("INSERT INTO one_time_account_setup(id,token_hash) VALUES(1,$1) ON CONFLICT(id) DO NOTHING", [setupHash]);
-    }
     await pool.query("ALTER TABLE rider_profiles ADD COLUMN IF NOT EXISTS photo_data BYTEA");
     await pool.query("ALTER TABLE rider_profiles ADD COLUMN IF NOT EXISTS photo_mime TEXT");
     await pool.query("ALTER TABLE wallet_transactions ADD COLUMN IF NOT EXISTS reviewed_by BIGINT");
