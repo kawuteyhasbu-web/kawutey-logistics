@@ -1,0 +1,55 @@
+/* KAWUTEY LOGISTICS — VISUAL BLOCK 4: ADMIN */
+:root{--kl-admin-navy:#082b68;--kl-admin-deep:#041a43;--kl-admin-orange:#ff7900;--kl-admin-line:#dce6f2}
+body{background:radial-gradient(circle at 8% 0%,#e7efff 0,transparent 33%),linear-gradient(180deg,#f3f6fb,#edf2f9);color:#102b55}
+.wrap{max-width:1420px;padding:clamp(12px,2.5vw,34px)}
+.head,.card{border:1px solid #dce6f2;border-radius:20px;box-shadow:0 12px 32px rgba(8,43,104,.07)}
+.head{min-height:82px;padding:16px 24px;background:linear-gradient(105deg,#fff,#f1f6ff);position:relative;overflow:hidden}
+.head:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#082b68,#1670c7,#ff7900)}
+.brand img{height:62px}.brand h1{font-size:1.55rem;letter-spacing:-.045em}.brand small{letter-spacing:.13em}
+.head>a{border-radius:99px;background:#edf3ff;padding:11px 17px;color:#082b68}
+#loginCard{max-width:600px;margin:clamp(25px,6vh,80px) auto;padding:clamp(25px,4vw,42px);border-radius:25px;background:linear-gradient(145deg,#fff,#f7faff);box-shadow:0 20px 50px rgba(8,43,104,.12)}
+#loginCard h2{font-size:1.9rem;color:#082b68}
+#loginCard p{line-height:1.7;color:#64748b}
+#loginForm{gap:12px}
+#loginForm input{min-height:50px;border-radius:12px}
+#loginForm button[type=submit],#loginButton{min-height:49px;background:linear-gradient(105deg,#ff8b16,#ff6500);border-radius:12px;box-shadow:0 9px 20px rgba(255,112,0,.2)}
+#dashboard{gap:20px}
+.admin-hero{min-height:290px;border-radius:25px;background:radial-gradient(circle at 83% 18%,rgba(55,145,255,.5),transparent 32%),linear-gradient(120deg,#041a43,#082b68 60%,#0b55a8);box-shadow:0 20px 42px rgba(4,26,67,.2);overflow:hidden}
+.admin-hero-copy{padding:clamp(28px,4vw,52px)}
+.admin-hero h2{font-size:clamp(2.1rem,4vw,3.3rem);letter-spacing:-.055em}
+.admin-hero p{max-width:580px;line-height:1.7}
+.admin-hero-art{transform:scale(1.08)}
+#kl-admin-quicknav{position:sticky;top:8px;z-index:50;display:flex;gap:7px;overflow-x:auto;padding:10px;border:1px solid #dce6f2;border-radius:17px;background:rgba(255,255,255,.94);box-shadow:0 8px 24px rgba(8,43,104,.07);backdrop-filter:blur(12px)}
+#kl-admin-quicknav a{flex:0 0 auto;padding:11px 15px;border-radius:11px;background:#f0f5fd;color:#123d72;font-weight:800;text-decoration:none}
+#kl-admin-quicknav a:hover{background:#082b68;color:#fff}
+#dashboardActions{display:flex;align-items:end;gap:12px;flex-wrap:wrap;padding:16px 19px}
+#dashboardActions button{min-height:43px}
+.admin-section{border-radius:19px!important;border:1px solid #dce6f2!important;box-shadow:0 9px 25px rgba(8,43,104,.06)!important}
+.admin-section>summary{min-height:62px;padding:18px 22px!important;font-size:1rem!important}
+.admin-section[open]>summary{background:#edf4ff!important}
+.admin-section .section-card{padding:clamp(15px,2vw,25px)!important}
+#dashboard>.card{padding:clamp(18px,2.5vw,28px);border-radius:20px}
+#dashboard>.card>h2{font-size:1.35rem}
+#dashboard .item{border-radius:15px;border-color:#dce6f2;background:#fbfcff;padding:17px}
+#dashboard button{min-height:42px;border-radius:11px}
+#dashboard input:not([type=checkbox]),#dashboard select,#dashboard textarea{min-height:45px;border-radius:11px}
+#commissionSummaryCard{border-top:5px solid #ff7900;background:linear-gradient(145deg,#fff,#f5f8ff)}
+#commissionSummaryCard .commission-metric{border-radius:15px;padding:18px}
+@media(max-width:760px){
+ .wrap{padding:10px 10px 30px}
+ .head{padding:14px;align-items:flex-start}.brand img{height:48px}.brand h1{font-size:1.15rem}
+ #loginCard{margin:20px 2px;padding:22px 17px;border-radius:19px}
+ .admin-hero{min-height:0;border-radius:19px}.admin-hero-copy{padding:23px 19px}
+ .admin-hero h2{font-size:2rem}.admin-hero-art{min-height:210px}
+ #kl-admin-quicknav{top:4px;border-radius:13px;padding:7px}
+ #kl-admin-quicknav a{padding:10px 12px;font-size:.78rem}
+ #dashboardActions{position:relative;top:auto;display:grid;grid-template-columns:1fr;align-items:stretch}
+ #dashboardActions>*{width:100%}
+ #dashboard>.card{padding:15px;border-radius:16px}
+ .admin-section{border-radius:15px!important}
+ .admin-section>summary{min-height:55px;padding:14px!important;font-size:.9rem!important}
+ .admin-section .section-card{padding:12px!important}
+ #commissionSummaryCard .commission-grid{grid-template-columns:1fr 1fr}
+ #dashboard table{display:block;max-width:100%;overflow-x:auto}
+}
+@media(max-width:390px){.brand small{font-size:.62rem}#commissionSummaryCard .commission-grid{gap:7px}#commissionSummaryCard .commission-metric{padding:11px}}
