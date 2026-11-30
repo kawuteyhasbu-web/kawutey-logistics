@@ -5156,6 +5156,37 @@ table{max-width:100%}
  #home *,#home *:before,#home *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
+
+<style id="kl-homepage-final-finish-20261130">
+@media(min-width:761px){
+ body:has(#home:not(.hidden)){overflow:hidden!important;background:#061a42!important}
+ body:has(#home:not(.hidden)) .container{height:100dvh!important;max-height:100dvh!important;overflow:hidden!important;padding:10px 18px!important;gap:8px!important}
+ body:has(#home:not(.hidden)) .container>header{grid-template-columns:250px minmax(0,1fr) 176px!important;flex:0 0 78px!important;height:78px!important;min-height:78px!important;padding:7px 12px!important;gap:8px!important;background:linear-gradient(90deg,#fff 0 20%,#082b68 20% 100%)!important;border:1px solid rgba(255,255,255,.55)!important;border-bottom:4px solid #ff7900!important;border-radius:18px!important;box-shadow:0 8px 25px #0003!important}
+ body:has(#home:not(.hidden)) .kl-topnav{height:48px!important;border:1px solid #ffffff66!important;border-radius:15px!important;padding:3px!important}
+ body:has(#home:not(.hidden)) .kl-topnav .tab-btn{padding:8px 9px!important;color:#fff!important;font-weight:800!important}
+ body:has(#home:not(.hidden)) .kl-topnav .tab-btn.active{background:#ff7900!important;color:#fff!important}
+ body:has(#home:not(.hidden)) .kl-header-actions{display:flex!important;justify-content:flex-end!important;align-items:center!important;gap:7px!important}
+ body:has(#home:not(.hidden)) .kl-header-actions button{min-height:42px!important;padding:0 13px!important;border-radius:24px!important;font-size:.78rem!important;font-weight:850!important;cursor:pointer!important}
+ body:has(#home:not(.hidden)) .kl-header-actions .kl-login-trigger{background:#fff!important;color:#082b68!important;border:1px solid #dce6f5!important}
+ body:has(#home:not(.hidden)) .kl-header-actions .kl-register-trigger{background:#ff7900!important;color:#fff!important;border:1px solid #ff7900!important;box-shadow:0 7px 18px #ff790044!important}
+ body:has(#home:not(.hidden)) #home{min-height:0!important;flex:1 1 0!important;height:0!important;overflow:hidden!important}
+ body:has(#home:not(.hidden)) #home .kl-hero{min-height:0!important;flex:1 1 0!important;height:0!important;grid-template-columns:46% 54%!important;border-radius:20px 20px 0 0!important;overflow:hidden!important;background:linear-gradient(115deg,#04183f,#082b68 62%,#0b4e91)!important}
+ body:has(#home:not(.hidden)) #home .kl-hero-copy{padding:clamp(24px,3vw,48px)!important}
+ body:has(#home:not(.hidden)) #home .kl-hero h2{font-size:clamp(3.3rem,5.2vw,5.7rem)!important;line-height:.96!important}
+ body:has(#home:not(.hidden)) #home .kl-slogan{font-size:clamp(1.35rem,2.1vw,2.2rem)!important;white-space:normal!important;line-height:1.12!important}
+ body:has(#home:not(.hidden)) #home .kl-hero-art{display:block!important;position:relative!important;min-width:0!important;min-height:0!important;height:100%!important;overflow:hidden!important;border-radius:0 18px 18px 0!important;background:#082b68!important}
+ body:has(#home:not(.hidden)) #home .kl-hero-art img{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-width:none!important;object-fit:cover!important;object-position:center 43%!important;opacity:1!important;visibility:visible!important;z-index:1!important}
+ body:has(#home:not(.hidden)) #home .kl-hero-art:after{content:"KAWUTEY LOGISTICS  •  YOUR PACKAGE, OUR PRIORITY"!important;z-index:2!important}
+ body:has(#home:not(.hidden)) #home .kl-trust-strip{flex:0 0 104px!important;height:104px!important;max-height:104px!important;border-top:4px solid #ff7900!important}
+ body:has(#home:not(.hidden)) #home>.kl-audience,body:has(#home:not(.hidden)) #home>.kl-bottom-cta,body:has(#home:not(.hidden)) #home>.kl-footer{display:none!important}
+}
+@media(max-width:760px){
+ .kl-hero-art{position:relative!important;display:block!important;overflow:hidden!important;background:#082b68!important}
+ .kl-hero-art img{display:block!important;width:100%!important;max-width:none!important;height:100%!important;min-height:250px!important;object-fit:cover!important;object-position:center 43%!important;opacity:1!important;visibility:visible!important}
+ .kl-header-actions .kl-login-trigger{background:#082b68!important;color:#fff!important}
+ .kl-header-actions .kl-register-trigger{background:#ff7900!important;color:#fff!important}
+}
+</style>
 </head>
 <body>
   <div class="container">
@@ -5197,7 +5228,7 @@ table{max-width:100%}
           
         </div>
         <div class="kl-hero-art" aria-label="Ghanaian delivery riders ready for parcel deliveries">
-          <img src="assets/kawutey-approved-hero.webp" alt="Ghanaian woman courier beside her delivery scooter" loading="eager" fetchpriority="high">
+          <img src="assets/kawutey-approved-hero.jpg" alt="Ghanaian woman courier beside her delivery scooter" loading="eager" fetchpriority="high">
         </div>
       </section>
       <section class="kl-trust-strip" aria-label="Service highlights">
