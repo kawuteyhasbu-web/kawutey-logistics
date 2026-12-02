@@ -1175,6 +1175,46 @@ button:focus-visible,.btn:focus-visible,.tab-btn:focus-visible,a:focus-visible{o
 }
 @media(prefers-reduced-motion:reduce){.kl-journey-photo img{transform:none}}
 
+
+/* A + D — premium public-page finishing */
+.kl-about-finish,.kl-contact-finish{max-width:1240px}
+.kl-about-masthead,.kl-contact-masthead{position:relative;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;min-height:clamp(430px,61vh,620px);border-radius:29px;background:radial-gradient(circle at 10% 0%,rgba(44,120,221,.36),transparent 38%),linear-gradient(125deg,#04183f,#0b3d82);box-shadow:0 24px 60px rgba(4,26,67,.18)}
+.kl-about-masthead-copy,.kl-contact-masthead>div:first-child{align-self:center;padding:clamp(34px,5vw,68px);color:white}
+.kl-about-masthead h2,.kl-contact-masthead h2{margin:17px 0;color:white;font-size:clamp(2.9rem,5.4vw,5.15rem);line-height:.98;letter-spacing:-.065em}
+.kl-about-masthead h2 em,.kl-contact-masthead h2 em{color:#ff8b20;font-style:normal}
+.kl-about-masthead-copy>p,.kl-contact-masthead>div:first-child>p{max-width:550px;color:#dbe8fb;font-size:1.05rem;line-height:1.8}
+.kl-about-stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.22)}
+.kl-about-stats div{display:flex;flex-direction:column;gap:5px}.kl-about-stats strong{color:#ff922b;font-size:1.35rem}.kl-about-stats span{color:#d4e2f6;font-size:.75rem}
+.kl-about-art{position:relative;min-height:430px;overflow:hidden}.kl-about-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,24,63,.24),transparent 35%),linear-gradient(0deg,rgba(4,24,63,.52),transparent 55%)}
+.kl-about-art img{width:100%;height:100%;min-height:430px;object-fit:cover;object-position:center}
+.kl-about-photo-tag{position:absolute;z-index:2;left:24px;bottom:25px;padding:12px 16px;border:1px solid rgba(255,255,255,.6);border-radius:12px;background:rgba(4,24,63,.55);color:#fff;font-size:.7rem;font-weight:900;letter-spacing:.12em}
+.kl-about-story{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px;align-items:center;padding:48px 3.5%}
+.kl-about-story h3{margin:10px 0;color:#082b68;font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.12;letter-spacing:-.04em}
+.kl-about-story>p{color:#60748f;font-size:1rem;line-height:1.9}
+.kl-about-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.kl-about-pillars article{padding:25px;border:1px solid #dce6f2;border-radius:20px;background:linear-gradient(145deg,#fff,#f3f7fd);box-shadow:0 12px 30px rgba(8,43,104,.06)}
+.kl-about-pillars article>span{color:#f0780a;font-size:.68rem;font-weight:950;letter-spacing:.13em}
+.kl-about-pillars h3{margin:15px 0 9px;color:#082b68;font-size:1.22rem}.kl-about-pillars p{color:#687b94;font-size:.9rem;line-height:1.7}
+.kl-about-cta{margin-top:18px;padding:34px;border-radius:22px;background:linear-gradient(105deg,#082657,#0c4b96);color:#fff}
+.kl-about-cta h3{margin:10px 0;font-size:2rem}.kl-about-cta p{color:#d5e4f8}.kl-about-cta>div{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.kl-about-outline{border:1px solid rgba(255,255,255,.6);background:transparent;color:#fff}
+.kl-contact-masthead{grid-template-columns:1.2fr .8fr;min-height:clamp(350px,47vh,480px)}
+.kl-contact-mark{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:14px;margin:35px;border:1px solid rgba(255,255,255,.24);border-radius:25px;background:radial-gradient(circle,rgba(255,255,255,.13),rgba(255,255,255,.025));color:#fff;text-align:center}
+.kl-contact-mark>span{display:grid;place-items:center;width:132px;height:132px;border:5px solid #ff8b20;border-radius:38px;background:#fff;color:#082b68;font-size:4rem;font-weight:1000;letter-spacing:-.1em;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.kl-contact-mark strong{font-size:1.35rem}.kl-contact-mark small{color:#ffb46e;font-size:.64rem;font-weight:900;letter-spacing:.16em}
+.kl-contact-methods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:20px 0}
+.kl-contact-method{display:flex;flex-direction:column;align-items:flex-start;min-height:205px;padding:24px;border:1px solid #dce6f2;border-radius:20px;background:linear-gradient(145deg,#fff,#f3f7fd);color:inherit;text-decoration:none;box-shadow:0 12px 30px rgba(8,43,104,.065);transition:transform .2s,box-shadow .2s}
+.kl-contact-method:hover{transform:translateY(-5px);box-shadow:0 19px 38px rgba(8,43,104,.13)}
+.kl-contact-method-icon{display:grid;place-items:center;width:43px;height:43px;margin-bottom:17px;border-radius:14px;background:#fff0e3;color:#e76d00;font-size:1.2rem}
+.kl-contact-method small{color:#e8750a;font-size:.65rem;font-weight:950;letter-spacing:.13em}
+.kl-contact-method strong{margin:8px 0;color:#082b68;font-size:1.25rem}.kl-contact-method .kl-contact-email{font-size:clamp(.85rem,1.2vw,1.12rem);overflow-wrap:anywhere}
+.kl-contact-method>span:last-child{display:flex;justify-content:space-between;gap:15px;width:100%;margin-top:auto;color:#71829a;font-size:.8rem}.kl-contact-method>span:last-child b{color:#f0780a}
+.kl-contact-bottom{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap;padding:27px 30px;border-radius:22px;background:#071f4b;color:#fff}
+.kl-contact-bottom h3{margin:8px 0;font-size:1.65rem}.kl-contact-bottom p{margin:0;color:#d2e0f4}.kl-contact-social{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.kl-contact-social a{padding:12px 16px;border:1px solid rgba(255,255,255,.35);border-radius:12px;color:#fff;text-decoration:none;font-weight:800}.kl-contact-social a b{color:#ff922b}.kl-contact-social>span{width:100%;color:#ffb46e;font-size:.72rem;text-align:right}
+@media(max-width:800px){.kl-about-masthead,.kl-contact-masthead{grid-template-columns:1fr}.kl-about-art{min-height:300px;max-height:370px}.kl-about-art img{min-height:300px;max-height:370px}.kl-contact-mark{min-height:250px;margin:0 22px 22px}.kl-about-story{grid-template-columns:1fr;gap:8px;padding:32px 8px}.kl-about-pillars{grid-template-columns:1fr}.kl-contact-methods{grid-template-columns:1fr}}
+@media(max-width:600px){.kl-about-masthead,.kl-contact-masthead{border-radius:20px}.kl-about-masthead-copy,.kl-contact-masthead>div:first-child{padding:30px 22px}.kl-about-masthead h2,.kl-contact-masthead h2{font-size:2.9rem}.kl-about-stats{gap:14px}.kl-about-cta{padding:25px 20px}.kl-contact-bottom{padding:23px 20px}.kl-contact-social{width:100%}.kl-contact-social a{flex:1;text-align:center}}
+
 </style>
 <style>
 /* Kawutey Logistics — public portal visual refinement */
@@ -5336,13 +5376,14 @@ table{max-width:100%}
 
 
     <!-- ABOUT US PAGE -->
-    <section id="aboutPage" class="section hidden kl-content-page">
-      <div class="kl-page-hero"><span class="kl-eyebrow">ABOUT KAWUTEY LOGISTICS</span><h2>Moving packages. Supporting businesses.</h2><p>We help vendors arrange package pickups and give riders a platform to manage delivery opportunities and their work.</p></div>
-      <div class="kl-content-grid">
-        <article><span class="kl-card-kicker">OUR PURPOSE</span><h3>Your package, Our priority.</h3><p>Our focus is to make everyday pickup and delivery coordination clearer for vendors, riders and the people receiving their packages.</p></article>
-        <article><span class="kl-card-kicker">OUR APPROACH</span><h3>Clarity at every step.</h3><p>From submitting a pickup request to following its progress, our platform is designed to keep the important details accessible.</p></article>
+    <section id="aboutPage" class="section hidden kl-content-page kl-about-finish">
+      <div class="kl-about-masthead">
+        <div class="kl-about-masthead-copy"><span class="kl-journey-kicker">A GHANAIAN DELIVERY PARTNER</span><h2>Moving packages.<br><em>Moving possibilities.</em></h2><p>Kawutey Logistics brings vendors and delivery riders together through a clearer, more organised way to coordinate pickups and deliveries.</p><div class="kl-about-stats"><div><strong>01</strong><span>One connected platform</span></div><div><strong>02</strong><span>Vendor and rider communities</span></div><div><strong>GH</strong><span>Proudly serving Ghana</span></div></div></div>
+        <div class="kl-about-art"><img src="assets/kawutey-approved-hero.jpg" alt="Kawutey woman and delivery riders from the approved brand reference" loading="eager"><span class="kl-about-photo-tag">YOUR PACKAGE · OUR PRIORITY</span></div>
       </div>
-      <div class="kl-page-cta"><h3>Ready to work with Kawutey Logistics?</h3><button class="btn btn-accent" data-section="vendor">Get started as a vendor</button><button class="btn btn-primary" data-section="rider">Join as a rider</button></div>
+      <div class="kl-about-story"><div><span class="kl-journey-kicker">WHO WE ARE</span><h3>Built around the people who keep business moving.</h3></div><p>We support businesses that need dependable package collection and riders looking for organised delivery opportunities. Our platform is designed to make the key steps—from account setup to pickup activity—easier to follow.</p></div>
+      <div class="kl-about-pillars"><article><span>01 / OUR PURPOSE</span><h3>Make delivery easier to organise.</h3><p>Give vendors a straightforward way to request pickups and follow their activity.</p></article><article><span>02 / OUR COMMUNITY</span><h3>Connect vendors and riders.</h3><p>Bring the people arranging deliveries and the people carrying them together.</p></article><article><span>03 / OUR PROMISE</span><h3>Keep the details clear.</h3><p>Make important account, assignment and delivery information easier to access.</p></article></div>
+      <div class="kl-about-cta"><span class="kl-journey-kicker">LET'S MOVE FORWARD</span><h3>Be part of the Kawutey network.</h3><p>Whether you run a business or deliver packages, there's a place for you here.</p><div><button class="btn btn-accent" data-section="vendorLandingPage">I'm a Vendor</button><button class="btn kl-about-outline" data-section="riderLandingPage">I'm a Rider</button></div></div>
     </section>
     <!-- HOW IT WORKS PAGE -->
     <section id="howPage" class="section hidden kl-content-page">
@@ -5355,14 +5396,14 @@ table{max-width:100%}
       <div class="kl-page-cta"><h3>Choose the portal that fits you.</h3><button class="btn btn-accent" data-section="vendor">Vendor portal</button><button class="btn btn-primary" data-section="rider">Rider portal</button></div>
     </section>
     <!-- CONTACT PAGE -->
-    <section id="contactPage" class="section hidden kl-content-page">
-      <div class="kl-page-hero"><span class="kl-eyebrow">WE'RE HERE TO HELP</span><h2>Contact Kawutey Logistics</h2><p>Reach out to us about vendor pickups, rider registration or general enquiries.</p></div>
-      <div class="kl-contact-grid">
-        <a href="tel:0242267974"><small>CALL US</small><strong>024 226 7974</strong><span>Speak with our team</span></a>
-        <a href="tel:0591114638"><small>CALL US</small><strong>059 111 4638</strong><span>Speak with our team</span></a>
-        <a href="mailto:kawuteyhasbu@gmail.com"><small>EMAIL US</small><strong>kawuteyhasbu@gmail.com</strong><span>Send us an enquiry</span></a>
+    <section id="contactPage" class="section hidden kl-content-page kl-contact-finish">
+      <div class="kl-contact-masthead"><div><span class="kl-journey-kicker">WE'RE READY TO LISTEN</span><h2>Let's talk.<br><em>We're here to help.</em></h2><p>Questions about a pickup, joining the rider network or using your account? Reach the Kawutey Logistics team through the channel that works best for you.</p></div><div class="kl-contact-mark"><span>KL</span><strong>Kawutey Logistics</strong><small>YOUR PACKAGE · OUR PRIORITY</small></div></div>
+      <div class="kl-contact-methods">
+        <a href="tel:0242267974" class="kl-contact-method"><span class="kl-contact-method-icon">☎</span><small>CALL OUR TEAM</small><strong>024 226 7974</strong><span>Speak with us directly <b>↗</b></span></a>
+        <a href="tel:0591114638" class="kl-contact-method"><span class="kl-contact-method-icon">☎</span><small>ALTERNATE LINE</small><strong>059 111 4638</strong><span>Another way to reach us <b>↗</b></span></a>
+        <a href="mailto:kawuteyhasbu@gmail.com" class="kl-contact-method"><span class="kl-contact-method-icon">✉</span><small>EMAIL OUR TEAM</small><strong class="kl-contact-email">kawuteyhasbu@gmail.com</strong><span>Send us your enquiry <b>↗</b></span></a>
       </div>
-      <div class="kl-page-cta"><h3>Follow our updates</h3><p>Find Kawutey Logistics on TikTok and Instagram.</p><a href="https://www.tiktok.com/@kawuteylogistics4u" target="_blank" rel="noopener noreferrer">@kawuteylogistics4u on TikTok</a><a href="https://www.instagram.com/kawuteylogistics4u/" target="_blank" rel="noopener noreferrer">@kawuteylogistics4u on Instagram</a></div>
+      <div class="kl-contact-bottom"><div><span class="kl-journey-kicker">FOLLOW THE JOURNEY</span><h3>Stay connected with Kawutey.</h3><p>Follow our updates, delivery stories and community news.</p></div><div class="kl-contact-social"><a href="https://www.tiktok.com/@kawuteylogistics4u" target="_blank" rel="noopener noreferrer">TikTok <b>↗</b></a><a href="https://www.instagram.com/kawuteylogistics4u/" target="_blank" rel="noopener noreferrer">Instagram <b>↗</b></a><span>@kawuteylogistics4u</span></div></div>
     </section>
 
 
