@@ -1089,6 +1089,92 @@ button:focus-visible,.btn:focus-visible,.tab-btn:focus-visible,a:focus-visible{o
  .kl-trust-strip small{font-size:.66rem}
 }
 
+
+/* DESKTOP PUBLIC PAGE BLUEPRINT — C, C.1, B, B.1, F; A and D share this finish */
+.kl-journey-page{max-width:1240px;margin:0 auto;padding:clamp(10px,1.6vw,22px) 0 34px}
+.kl-journey-hero{position:relative;isolation:isolate;display:grid;grid-template-columns:1.03fr .97fr;min-height:clamp(470px,63vh,650px);overflow:hidden;border-radius:30px;background:radial-gradient(circle at 18% 0%,rgba(31,108,207,.38),transparent 34%),linear-gradient(125deg,#04183f 0%,#082b68 56%,#0e4e9c 100%);box-shadow:0 26px 65px rgba(4,26,67,.22)}
+.kl-journey-copy{position:relative;z-index:2;align-self:center;padding:clamp(34px,5vw,70px);color:#fff}
+.kl-journey-kicker{display:inline-flex;color:#ff8b20;font-size:.72rem;font-weight:950;letter-spacing:.19em;text-transform:uppercase}
+.kl-journey-copy h2,.kl-registration-copy h2,.kl-login-heading h2{margin:17px 0 15px;color:#fff;font-size:clamp(2.7rem,5.4vw,5.1rem);line-height:.99;letter-spacing:-.065em}
+.kl-journey-copy h2 em{display:block;color:#ff8a16;font-style:normal}
+.kl-journey-copy>p{max-width:570px;color:#dbe8fb;font-size:clamp(1rem,1.35vw,1.16rem);line-height:1.8}
+.kl-journey-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.kl-journey-actions .btn{min-height:54px;padding:15px 23px;margin:0}
+.kl-journey-light{border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.1);color:#fff}
+.kl-journey-proof{display:flex;gap:17px;flex-wrap:wrap;margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.2);color:#c5d7f2;font-size:.65rem;font-weight:850;letter-spacing:.11em}
+.kl-journey-photo{position:relative;min-height:100%;overflow:hidden;background:#0b3676}
+.kl-journey-photo:before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(5,25,62,.22),transparent 36%),linear-gradient(0deg,rgba(4,22,54,.58),transparent 42%)}
+.kl-journey-photo img{display:block;width:100%;height:100%;min-height:470px;object-fit:cover;object-position:center;filter:saturate(1.08);transform:scale(1.015)}
+.kl-photo-caption{position:absolute;z-index:2;left:25px;right:25px;bottom:25px;display:flex;flex-direction:column;gap:4px;color:#fff;text-shadow:0 2px 15px rgba(0,0,0,.45)}
+.kl-photo-caption strong{font-size:1.35rem}.kl-photo-caption span{color:#e7effc}
+.kl-journey-benefits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:18px 0}
+.kl-journey-benefits article{position:relative;overflow:hidden;padding:24px 25px;border:1px solid #dce6f2;border-radius:20px;background:linear-gradient(145deg,#fff,#f4f8ff);box-shadow:0 10px 25px rgba(8,43,104,.065)}
+.kl-journey-benefits article>b{display:grid;place-items:center;width:39px;height:39px;margin-bottom:14px;border-radius:13px;background:#fff0e3;color:#e66b00;font-size:.82rem}
+.kl-journey-benefits h3{margin:0 0 8px;color:#082b68;font-size:1.15rem}.kl-journey-benefits p{color:#647992;line-height:1.65;font-size:.91rem}
+.kl-journey-bottom{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:23px 27px;border-radius:20px;background:linear-gradient(105deg,#071f4b,#0d4b97);color:#fff}
+.kl-journey-bottom>span{width:100%;color:#ff9a35;font-size:.67rem;font-weight:900;letter-spacing:.17em}.kl-journey-bottom>strong{flex:1 1 360px;font-size:1.2rem}.kl-journey-bottom .btn{margin:0}
+.kl-registration-layout{display:grid;grid-template-columns:1fr 1fr;min-height:clamp(480px,68vh,690px);overflow:hidden;border:1px solid #dce6f2;border-radius:28px;background:#fff;box-shadow:0 24px 58px rgba(8,43,104,.13)}
+.kl-registration-visual{position:relative;min-height:480px;overflow:hidden;background:#082b68}
+.kl-registration-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,22,54,.55),transparent 55%),linear-gradient(90deg,rgba(4,22,54,.12),transparent)}
+.kl-registration-visual img{width:100%;height:100%;min-height:480px;object-fit:cover;object-position:center}
+.kl-registration-stamp{position:absolute;z-index:2;left:25px;bottom:25px;padding:13px 17px;border:1px solid rgba(255,255,255,.65);border-radius:13px;background:rgba(5,29,70,.6);color:#fff;font-size:.78rem;font-weight:950;letter-spacing:.12em;line-height:1.45;backdrop-filter:blur(10px)}
+.kl-registration-copy{align-self:center;padding:clamp(30px,5vw,66px)}
+.kl-registration-copy h2{color:#082b68;font-size:clamp(2.3rem,4.3vw,3.8rem);line-height:1.02;letter-spacing:-.06em}
+.kl-registration-copy>p{color:#60748f;line-height:1.8;font-size:1.02rem}
+.kl-registration-copy ul{display:grid;gap:11px;margin:22px 0 26px;padding:0;list-style:none;color:#28466e}
+.kl-registration-copy li{position:relative;padding-left:28px}.kl-registration-copy li:before{content:"✓";position:absolute;left:0;top:0;color:#ff7900;font-weight:950}
+.kl-registration-copy .btn{width:100%;min-height:54px;margin:0}
+.kl-text-back{display:inline-flex;margin-top:14px;padding:7px 0;border:0;background:none;color:#174b8d;font-weight:800;cursor:pointer;text-align:left}
+.kl-text-back:hover{text-decoration:underline}
+.kl-shared-login{max-width:1080px;padding-top:clamp(30px,7vh,78px)}
+.kl-login-heading{text-align:center;max-width:750px;margin:0 auto 34px}
+.kl-login-heading h2{color:#082b68;font-size:clamp(2.25rem,4.4vw,3.8rem)}
+.kl-login-heading p{color:#667a95;line-height:1.75}
+.kl-login-choices{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.kl-login-choice{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;min-height:350px;padding:clamp(25px,4vw,42px);border:1px solid #dce6f2;border-radius:25px;background:linear-gradient(145deg,#fff,#f1f6ff);box-shadow:0 17px 38px rgba(8,43,104,.09)}
+.kl-login-rider{background:linear-gradient(145deg,#fff,#fff4e9)}
+.kl-login-symbol{display:grid;place-items:center;width:62px;height:62px;margin-bottom:23px;border-radius:20px;background:#082b68;color:#fff;font-size:1.7rem;font-weight:950;box-shadow:0 9px 22px rgba(8,43,104,.2)}
+.kl-login-rider .kl-login-symbol{background:#ff7900}
+.kl-login-choice h3{margin:9px 0;color:#082b68;font-size:1.8rem;letter-spacing:-.04em}
+.kl-login-choice p{flex:1;color:#627691;line-height:1.75}
+.kl-login-choice .btn{min-width:190px;margin:18px 0 0;min-height:50px}
+.kl-login-choice .kl-text-back{margin-top:12px}
+.kl-login-footer{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:27px;color:#71829a;font-size:.9rem}
+#aboutPage .kl-page-hero,#contactPage .kl-page-hero{min-height:clamp(280px,42vh,430px);display:flex;flex-direction:column;justify-content:center}
+#aboutPage .kl-content-grid article,#contactPage .kl-contact-grid>a{border-radius:22px;box-shadow:0 15px 34px rgba(8,43,104,.085)}
+@media(max-width:850px){
+ .kl-journey-hero{grid-template-columns:1fr;min-height:0}
+ .kl-journey-copy{padding:36px 30px 28px}
+ .kl-journey-copy h2{font-size:clamp(2.8rem,9vw,4.5rem)}
+ .kl-journey-photo{min-height:330px}
+ .kl-journey-photo img{min-height:330px;max-height:440px}
+ .kl-registration-layout{grid-template-columns:1fr}
+ .kl-registration-visual,.kl-registration-visual img{min-height:300px;max-height:390px}
+ .kl-registration-copy{padding:30px}
+}
+@media(max-width:650px){
+ .kl-journey-page{padding:8px 0 25px}
+ .kl-journey-hero{border-radius:20px}
+ .kl-journey-copy{padding:29px 21px 23px}
+ .kl-journey-copy h2{font-size:clamp(2.55rem,12vw,3.6rem)}
+ .kl-journey-copy>p{font-size:.94rem}
+ .kl-journey-proof{gap:9px;font-size:.56rem}
+ .kl-journey-photo,.kl-journey-photo img{min-height:250px;max-height:310px}
+ .kl-journey-benefits{grid-template-columns:1fr;gap:10px}
+ .kl-journey-benefits article{padding:19px}
+ .kl-journey-bottom{align-items:flex-start;flex-direction:column;padding:21px}
+ .kl-journey-bottom>*{width:100%}
+ .kl-registration-layout{border-radius:19px}
+ .kl-registration-visual,.kl-registration-visual img{min-height:235px;max-height:270px}
+ .kl-registration-copy{padding:24px 20px}
+ .kl-registration-copy h2{font-size:2.35rem}
+ .kl-login-choices{grid-template-columns:1fr;gap:13px}
+ .kl-login-choice{min-height:0;padding:24px;border-radius:20px}
+ .kl-login-choice .btn{width:100%}
+ .kl-login-footer{justify-content:flex-start;flex-direction:column;gap:3px}
+}
+@media(prefers-reduced-motion:reduce){.kl-journey-photo img{transform:none}}
+
 </style>
 <style>
 /* Kawutey Logistics — public portal visual refinement */
@@ -5202,14 +5288,14 @@ table{max-width:100%}
         <button type="button" class="tab-btn active" data-section="home" aria-current="page" aria-pressed="true">Home</button>
         <button type="button" class="tab-btn" data-section="aboutPage" aria-pressed="false">About Us</button>
         <button type="button" class="tab-btn" data-section="howPage" aria-pressed="false">Services</button>
-        <button type="button" class="tab-btn" data-section="vendor" aria-pressed="false">For Vendors</button>
-        <button type="button" class="tab-btn" data-section="rider" aria-pressed="false">For Riders</button>
+        <button type="button" class="tab-btn" data-section="vendorLandingPage" aria-pressed="false">For Vendors</button>
+        <button type="button" class="tab-btn" data-section="riderLandingPage" aria-pressed="false">For Riders</button>
         <button type="button" class="tab-btn" data-section="vendorSupportPage" aria-pressed="false">Support</button>
         <button type="button" class="tab-btn" data-section="contactPage" aria-pressed="false">Contact</button>
       </nav>
       <div class="kl-header-actions">
-        <button type="button" class="kl-login-trigger" data-section="vendor">Login</button>
-        <button type="button" class="kl-register-trigger" data-section="vendor">Register +</button>
+        <button type="button" class="kl-login-trigger" data-section="sharedLoginPage">Login</button>
+        <button type="button" class="kl-register-trigger" data-section="vendorLandingPage">Register +</button>
       </div>
     </header>
 
@@ -5222,8 +5308,8 @@ table{max-width:100%}
           <p class="kl-slogan">Your package, Our priority.</p>
           <p class="kl-hero-description">Fast, reliable and secure delivery for vendors and customers across Ghana.</p>
           <div class="kl-hero-actions">
-            <button class="btn btn-accent" data-section="vendor">Get Started <span aria-hidden="true">→</span></button>
-            <button class="btn kl-light-button" data-section="rider">Learn More</button>
+            <button class="btn btn-accent" data-section="vendorLandingPage">Get Started <span aria-hidden="true">→</span></button>
+            <button class="btn kl-light-button" data-section="riderLandingPage">Learn More</button>
           </div>
           
         </div>
@@ -5240,11 +5326,11 @@ table{max-width:100%}
       <section class="kl-audience">
         <div class="kl-section-heading"><span>ONE PLATFORM, TWO COMMUNITIES</span><h2>Built around the people who keep business moving.</h2><p>Whether you sell or deliver, Kawutey Logistics gives you a simpler way to get started.</p></div>
         <div class="kl-audience-grid">
-          <article class="kl-audience-card kl-vendor-card"><div class="kl-card-icon">▦</div><span class="kl-card-kicker">FOR VENDORS</span><h3>Grow your business. We'll help move your packages.</h3><p>Request pickups, set preferred times and follow your delivery activity from your vendor portal.</p><ul><li>Convenient pickup requests</li><li>Pickup history and updates</li><li>Access to assigned rider details</li></ul><button class="btn btn-primary" data-section="vendor">Explore Vendor Portal →</button></article>
-          <article class="kl-audience-card kl-rider-card"><div class="kl-card-icon">➤</div><span class="kl-card-kicker">FOR RIDERS</span><h3>Turn delivery opportunities into earnings.</h3><p>Register to join the rider network and manage available offers, assignments and wallet activity.</p><ul><li>View available delivery offers</li><li>Manage assignments and history</li><li>Track wallet transactions</li></ul><button class="btn btn-accent" data-section="rider">Explore Rider Portal →</button></article>
+          <article class="kl-audience-card kl-vendor-card"><div class="kl-card-icon">▦</div><span class="kl-card-kicker">FOR VENDORS</span><h3>Grow your business. We'll help move your packages.</h3><p>Request pickups, set preferred times and follow your delivery activity from your vendor portal.</p><ul><li>Convenient pickup requests</li><li>Pickup history and updates</li><li>Access to assigned rider details</li></ul><button class="btn btn-primary" data-section="vendorLandingPage">Explore Vendor Portal →</button></article>
+          <article class="kl-audience-card kl-rider-card"><div class="kl-card-icon">➤</div><span class="kl-card-kicker">FOR RIDERS</span><h3>Turn delivery opportunities into earnings.</h3><p>Register to join the rider network and manage available offers, assignments and wallet activity.</p><ul><li>View available delivery offers</li><li>Manage assignments and history</li><li>Track wallet transactions</li></ul><button class="btn btn-accent" data-section="riderLandingPage">Explore Rider Portal →</button></article>
         </div>
       </section>
-      <section class="kl-bottom-cta"><div><span>READY WHEN YOU ARE</span><h2>Let's get your next delivery moving.</h2><p>Choose the portal that matches what you do.</p></div><div><button class="btn btn-accent" data-section="vendor">I'm a Vendor</button><button class="btn kl-outline-light" data-section="rider">I'm a Rider</button></div></section>
+      <section class="kl-bottom-cta"><div><span>READY WHEN YOU ARE</span><h2>Let's get your next delivery moving.</h2><p>Choose the portal that matches what you do.</p></div><div><button class="btn btn-accent" data-section="vendorLandingPage">I'm a Vendor</button><button class="btn kl-outline-light" data-section="riderLandingPage">I'm a Rider</button></div></section>
       <footer class="kl-footer"><div><strong>Kawutey Logistics</strong><p>Your package, Our priority.</p></div><div class="kl-footer-contact"><a href="tel:0242267974">024 226 7974</a><a href="tel:0591114638">059 111 4638</a><a href="mailto:kawuteyhasbu@gmail.com">kawuteyhasbu@gmail.com</a></div><div class="kl-social"><span>Follow Kawutey Logistics</span><a href="https://www.tiktok.com/@kawuteylogistics4u" target="_blank" rel="noopener noreferrer" aria-label="TikTok">@ TikTok</a><a href="https://www.instagram.com/kawuteylogistics4u/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎ Instagram</a><small>@kawuteylogistics4u</small></div></footer>
     </div>
 
@@ -5297,6 +5383,101 @@ table{max-width:100%}
         <article><b>03</b><h3>Wallet and transactions</h3><p>Review your wallet history for deposits, acceptance commissions and any separately processed refunds.</p></article>
       </div>
       <div class="kl-page-cta"><h3>Need direct assistance?</h3><p>Contact our team with your rider reference and a brief description of the issue. Never share your password or full Ghana Card number.</p><a href="mailto:kawuteyhasbu@gmail.com">kawuteyhasbu@gmail.com</a><a href="tel:0591114638">059 111 4638</a></div>
+    </section>
+
+
+    <!-- KAWUTEY PUBLIC ENTRY PAGES: C, C.1, B, B.1 AND F -->
+    <section id="vendorLandingPage" class="section hidden kl-journey-page kl-vendor-journey">
+      <div class="kl-journey-hero">
+        <div class="kl-journey-copy">
+          <span class="kl-journey-kicker">FOR GHANAIAN BUSINESSES</span>
+          <h2>Grow your business. <em>We'll move your packages.</em></h2>
+          <p>Make deliveries simpler with a dependable pickup and delivery partner. Kawutey Logistics helps vendors arrange collections and keep track of delivery activity.</p>
+          <div class="kl-journey-actions">
+            <button class="btn btn-accent" data-section="vendorRegistrationPage">Register as a Vendor <span aria-hidden="true">→</span></button>
+            <button class="btn kl-journey-light" data-section="sharedLoginPage">Vendor Login</button>
+          </div>
+          <div class="kl-journey-proof"><span>01 / PICKUP REQUESTS</span><span>02 / RIDER ASSIGNMENT</span><span>03 / DELIVERY UPDATES</span></div>
+        </div>
+        <div class="kl-journey-photo">
+          <img src="assets/kawutey-approved-hero.jpg" alt="The woman and Kawutey delivery riders from the approved company reference" loading="eager">
+          <div class="kl-photo-caption"><strong>Kawutey Logistics</strong><span>Your package, our priority.</span></div>
+        </div>
+      </div>
+      <div class="kl-journey-benefits">
+        <article><b>01</b><h3>Request a pickup</h3><p>Share your collection location and package details in your vendor workspace.</p></article>
+        <article><b>02</b><h3>Stay informed</h3><p>Follow pickup activity and see rider assignment details when available.</p></article>
+        <article><b>03</b><h3>Keep business moving</h3><p>Manage your delivery requests and account from one place.</p></article>
+      </div>
+      <div class="kl-journey-bottom"><span>READY TO GET STARTED?</span><strong>Bring your deliveries into one simple workspace.</strong><button class="btn btn-accent" data-section="vendorRegistrationPage">Join the Vendor Network</button></div>
+    </section>
+
+    <section id="vendorRegistrationPage" class="section hidden kl-journey-page kl-registration-cover">
+      <div class="kl-registration-layout">
+        <div class="kl-registration-visual">
+          <img src="assets/kawutey-approved-hero.jpg" alt="Kawutey woman and delivery riders" loading="eager">
+          <span class="kl-registration-stamp">KAWUTEY<br>LOGISTICS</span>
+        </div>
+        <div class="kl-registration-copy">
+          <span class="kl-journey-kicker">VENDOR REGISTRATION · C.1</span>
+          <h2>Let's get your business moving.</h2>
+          <p>Start your Kawutey vendor account. Have your business name, contact details and operating location ready before continuing.</p>
+          <ul><li>Business and contact information</li><li>Working phone number and email address</li><li>Your business town or operating area</li></ul>
+          <button class="btn btn-accent" data-section="vendor">Continue to Vendor Registration <span aria-hidden="true">→</span></button>
+          <button class="kl-text-back" data-section="vendorLandingPage">← Back to For Vendors</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="riderLandingPage" class="section hidden kl-journey-page kl-rider-journey">
+      <div class="kl-journey-hero">
+        <div class="kl-journey-copy">
+          <span class="kl-journey-kicker">FOR DELIVERY RIDERS</span>
+          <h2>Ride with purpose. <em>Earn as you deliver.</em></h2>
+          <p>Join the Kawutey rider network and manage delivery opportunities, accepted assignments and wallet activity through your rider workspace.</p>
+          <div class="kl-journey-actions">
+            <button class="btn btn-accent" data-section="riderRegistrationPage">Register as a Rider <span aria-hidden="true">→</span></button>
+            <button class="btn kl-journey-light" data-kl-login="rider">Rider Login</button>
+          </div>
+          <div class="kl-journey-proof"><span>01 / APPLY</span><span>02 / GET APPROVED</span><span>03 / DELIVER</span></div>
+        </div>
+        <div class="kl-journey-photo">
+          <img src="assets/kawutey-approved-hero.jpg" alt="The woman and Kawutey delivery riders from the approved company reference" loading="eager">
+          <div class="kl-photo-caption"><strong>Ride with Kawutey</strong><span>Every package matters.</span></div>
+        </div>
+      </div>
+      <div class="kl-journey-benefits">
+        <article><b>01</b><h3>Apply to join</h3><p>Submit your details and the required rider profile information for review.</p></article>
+        <article><b>02</b><h3>Receive opportunities</h3><p>Once approved, view eligible delivery offers in your rider workspace.</p></article>
+        <article><b>03</b><h3>Manage your work</h3><p>Track assignments and review wallet transactions and commission activity.</p></article>
+      </div>
+      <div class="kl-journey-bottom"><span>READY TO RIDE?</span><strong>Take the next step with Kawutey Logistics.</strong><button class="btn btn-accent" data-section="riderRegistrationPage">Become a Kawutey Rider</button></div>
+    </section>
+
+    <section id="riderRegistrationPage" class="section hidden kl-journey-page kl-registration-cover">
+      <div class="kl-registration-layout">
+        <div class="kl-registration-visual">
+          <img src="assets/kawutey-approved-hero.jpg" alt="Kawutey woman and delivery riders" loading="eager">
+          <span class="kl-registration-stamp">RIDE WITH<br>KAWUTEY</span>
+        </div>
+        <div class="kl-registration-copy">
+          <span class="kl-journey-kicker">RIDER REGISTRATION · B.1</span>
+          <h2>Your rider journey starts here.</h2>
+          <p>Prepare your contact details, Ghana Card information, operating location and a recent profile photograph before continuing.</p>
+          <ul><li>Personal and contact details</li><li>Ghana Card information for account review</li><li>Recent rider profile photograph</li><li>Your town or operating area</li></ul>
+          <button class="btn btn-accent" data-section="rider">Continue to Rider Registration <span aria-hidden="true">→</span></button>
+          <button class="kl-text-back" data-section="riderLandingPage">← Back to For Riders</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="sharedLoginPage" class="section hidden kl-journey-page kl-shared-login">
+      <div class="kl-login-heading"><span class="kl-journey-kicker">WELCOME BACK</span><h2>Your Kawutey workspace is waiting.</h2><p>Choose the account you want to access. The existing secure sign-in process remains unchanged.</p></div>
+      <div class="kl-login-choices">
+        <article class="kl-login-choice kl-login-vendor"><span class="kl-login-symbol">V</span><span class="kl-journey-kicker">VENDOR ACCOUNT</span><h3>Welcome back, Vendor.</h3><p>Sign in to manage your business profile, pickup requests and delivery updates.</p><button class="btn btn-accent" data-kl-login="vendor">Vendor Login <span aria-hidden="true">→</span></button><button class="kl-text-back" data-section="vendorRegistrationPage">New vendor? Create an account</button></article>
+        <article class="kl-login-choice kl-login-rider"><span class="kl-login-symbol">R</span><span class="kl-journey-kicker">RIDER ACCOUNT</span><h3>Welcome back, Rider.</h3><p>Sign in to view delivery opportunities, assignments and your rider wallet.</p><button class="btn btn-primary" data-kl-login="rider">Rider Login <span aria-hidden="true">→</span></button><button class="kl-text-back" data-section="riderRegistrationPage">New rider? Apply here</button></article>
+      </div>
+      <div class="kl-login-footer"><span>Need help accessing your account?</span><button class="kl-text-back" data-section="contactPage">Contact Kawutey Support</button></div>
     </section>
 
     <!-- VENDOR PORTAL -->
@@ -5591,6 +5772,13 @@ table{max-width:100%}
       const target = event.target.closest("button, a");
       if (!target) return;
 
+      const loginChoice = target.closest("[data-kl-login]");
+      if (loginChoice) {
+        const role = loginChoice.getAttribute("data-kl-login");
+        if (role === "vendor") { showSection("vendor"); showVendorLogin(); }
+        else if (role === "rider") { showSection("rider"); showRiderLogin(); }
+        return;
+      }
       const sectionButton = target.closest("[data-section]");
       if (sectionButton) { showSection(sectionButton.getAttribute("data-section")); return; }
 
@@ -5677,7 +5865,7 @@ table{max-width:100%}
     });
 
     function showSection(sectionId) {
-      const allowedSections = ["home", "vendor", "rider", "aboutPage", "howPage", "contactPage", "vendorSupportPage", "riderSupportPage"];
+      const allowedSections = ["home", "vendor", "rider", "aboutPage", "howPage", "contactPage", "vendorSupportPage", "riderSupportPage", "vendorLandingPage", "vendorRegistrationPage", "riderLandingPage", "riderRegistrationPage", "sharedLoginPage"];
       if (!allowedSections.includes(sectionId)) return;
 
       document.querySelectorAll(".section").forEach(section => {
