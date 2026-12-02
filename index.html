@@ -5932,6 +5932,12 @@ table{max-width:100%}
         section.classList.toggle("hidden", section.id !== sectionId);
       });
 
+      // Reset scroll position when moving between public pages.
+      window.scrollTo({
+        top: 0,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"
+      });
+
       const navigation = document.querySelector(".container>.tabs");
       document.querySelectorAll(".tab-btn").forEach(button => {
         const isActive = button.getAttribute("data-section") === sectionId;
