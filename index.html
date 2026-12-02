@@ -5332,6 +5332,120 @@ table{max-width:100%}
  .kl-header-actions .kl-register-trigger{background:#ff7900!important;color:#fff!important}
 }
 </style>
+
+<style id="kl-unified-global-header">
+/* One consistent Kawutey header across every page state */
+body .container>header,
+body:has(#home:not(.hidden)) .container>header{
+  position:sticky!important;top:0!important;z-index:100!important;
+  display:grid!important;grid-template-columns:minmax(205px,auto) minmax(0,1fr) auto!important;
+  align-items:center!important;gap:clamp(8px,1.2vw,18px)!important;
+  width:100%!important;min-height:82px!important;height:auto!important;
+  margin:0 0 18px!important;padding:10px clamp(12px,2vw,22px)!important;
+  border:1px solid #dce6f3!important;border-bottom:4px solid #ff7900!important;
+  border-radius:17px!important;background:linear-gradient(100deg,#fff 0%,#f8faff 100%)!important;
+  box-shadow:0 8px 24px rgba(7,31,74,.10)!important;
+  backdrop-filter:saturate(150%) blur(12px)!important;
+}
+body .container>header .logo-area,
+body:has(#home:not(.hidden)) .container>header .logo-area{
+  display:flex!important;align-items:center!important;min-width:0!important;gap:10px!important;
+}
+body .container>header .logo-area img,
+body:has(#home:not(.hidden)) .container>header .logo-area img{
+  width:58px!important;height:54px!important;max-width:58px!important;object-fit:contain!important;flex:0 0 auto!important;
+}
+body .container>header .logo-text h1,
+body:has(#home:not(.hidden)) .container>header .logo-text h1{
+  color:#082b68!important;font-size:clamp(1rem,1.35vw,1.35rem)!important;line-height:1.12!important;white-space:nowrap!important;
+}
+body .container>header .logo-text span,
+body:has(#home:not(.hidden)) .container>header .logo-text span{
+  display:block!important;color:#e36c00!important;font-size:.57rem!important;font-weight:900!important;letter-spacing:.08em!important;white-space:nowrap!important;
+}
+body .container>header .kl-topnav,
+body:has(#home:not(.hidden)) .container>header .kl-topnav{
+  position:static!important;top:auto!important;z-index:auto!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;flex-wrap:nowrap!important;
+  min-width:0!important;width:auto!important;height:auto!important;gap:clamp(1px,.35vw,6px)!important;
+  margin:0!important;padding:4px!important;border:0!important;border-radius:13px!important;
+  background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;overflow:visible!important;
+}
+body .container>header .kl-topnav .tab-btn,
+body:has(#home:not(.hidden)) .container>header .kl-topnav .tab-btn{
+  flex:0 1 auto!important;min-width:0!important;min-height:40px!important;
+  margin:0!important;padding:9px clamp(7px,.85vw,13px)!important;
+  border:1px solid transparent!important;border-radius:10px!important;
+  background:transparent!important;color:#24446f!important;
+  font-size:clamp(.68rem,.82vw,.84rem)!important;font-weight:800!important;
+  line-height:1.1!important;white-space:nowrap!important;box-shadow:none!important;
+}
+body .container>header .kl-topnav .tab-btn.active,
+body:has(#home:not(.hidden)) .container>header .kl-topnav .tab-btn.active{
+  border-color:#ff7900!important;background:#ff7900!important;color:#fff!important;
+}
+body .container>header .kl-topnav .tab-btn:hover:not(.active),
+body:has(#home:not(.hidden)) .container>header .kl-topnav .tab-btn:hover:not(.active){
+  border-color:#dce6f3!important;background:#f0f5fc!important;color:#082b68!important;transform:none!important;
+}
+body .container>header .kl-header-actions,
+body:has(#home:not(.hidden)) .container>header .kl-header-actions{
+  display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:7px!important;
+  min-width:0!important;white-space:nowrap!important;
+}
+body .container>header .kl-header-actions button,
+body:has(#home:not(.hidden)) .container>header .kl-header-actions button{
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  min-height:42px!important;margin:0!important;padding:0 14px!important;
+  border:1px solid #dce6f3!important;border-radius:24px!important;
+  font-size:.78rem!important;font-weight:850!important;white-space:nowrap!important;cursor:pointer!important;
+  box-shadow:none!important;
+}
+body .container>header .kl-login-trigger,
+body:has(#home:not(.hidden)) .container>header .kl-login-trigger{background:#fff!important;color:#082b68!important}
+body .container>header .kl-register-trigger,
+body:has(#home:not(.hidden)) .container>header .kl-register-trigger{background:#ff7900!important;border-color:#ff7900!important;color:#fff!important}
+@media(max-width:980px){
+ body .container>header,body:has(#home:not(.hidden)) .container>header{
+  grid-template-columns:minmax(180px,auto) minmax(0,1fr)!important;row-gap:8px!important;
+ }
+ body .container>header .kl-topnav,body:has(#home:not(.hidden)) .container>header .kl-topnav{
+  grid-column:1/-1!important;grid-row:2!important;justify-content:flex-start!important;
+  overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:thin!important;
+ }
+ body .container>header .kl-header-actions,body:has(#home:not(.hidden)) .container>header .kl-header-actions{
+  grid-column:2!important;grid-row:1!important;
+ }
+}
+@media(max-width:600px){
+ body .container>header,body:has(#home:not(.hidden)) .container>header{
+  position:relative!important;top:auto!important;grid-template-columns:minmax(0,1fr) auto!important;
+  min-height:0!important;padding:9px 10px!important;margin-bottom:13px!important;border-radius:14px!important;gap:7px!important;
+ }
+ body .container>header .logo-area img,body:has(#home:not(.hidden)) .container>header .logo-area img{
+  width:43px!important;height:42px!important;max-width:43px!important;
+ }
+ body .container>header .logo-text h1,body:has(#home:not(.hidden)) .container>header .logo-text h1{font-size:.96rem!important}
+ body .container>header .logo-text span,body:has(#home:not(.hidden)) .container>header .logo-text span{font-size:.48rem!important}
+ body .container>header .kl-header-actions,body:has(#home:not(.hidden)) .container>header .kl-header-actions{
+  grid-column:2!important;grid-row:1!important;gap:5px!important;
+ }
+ body .container>header .kl-header-actions button,body:has(#home:not(.hidden)) .container>header .kl-header-actions button{
+  min-height:36px!important;padding:0 10px!important;font-size:.7rem!important;
+ }
+ body .container>header .kl-topnav,body:has(#home:not(.hidden)) .container>header .kl-topnav{
+  grid-column:1/-1!important;grid-row:2!important;width:100%!important;gap:3px!important;
+  padding:2px 0!important;overflow-x:auto!important;justify-content:flex-start!important;
+ }
+ body .container>header .kl-topnav .tab-btn,body:has(#home:not(.hidden)) .container>header .kl-topnav .tab-btn{
+  flex:0 0 auto!important;min-height:36px!important;padding:8px 10px!important;font-size:.72rem!important;
+ }
+}
+@media(prefers-reduced-motion:reduce){
+ body .container>header *,body .container>header *:before,body .container>header *:after{transition:none!important;animation:none!important}
+}
+</style>
+
 </head>
 <body>
   <div class="container">
