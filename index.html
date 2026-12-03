@@ -7494,3 +7494,24 @@ body:has(#home:not(.hidden)) .container>header .kl-register-trigger{background:#
   </script>
 </body>
 </html>
+<style>
+
+/* C — For Vendors: final hero layout and clear, visible actions */
+#vendorLandingPage .kl-journey-hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);align-items:stretch;overflow:hidden}
+#vendorLandingPage .kl-journey-copy{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center}
+#vendorLandingPage .kl-journey-actions{display:flex!important;flex-wrap:wrap!important;gap:12px!important;margin-top:24px!important;visibility:visible!important;opacity:1!important}
+#vendorLandingPage .kl-journey-actions .btn{display:inline-flex!important;align-items:center;justify-content:center;visibility:visible!important;opacity:1!important;min-height:48px;padding:13px 22px;font-weight:800;position:relative;z-index:3}
+#vendorLandingPage .kl-journey-actions .btn-accent{background:#ff7a1a!important;color:#fff!important}
+#vendorLandingPage .kl-journey-actions .kl-journey-light{background:#fff!important;color:#103b78!important;border:2px solid #fff!important}
+#vendorLandingPage .kl-journey-photo{position:relative;min-width:0;min-height:470px;overflow:hidden;border-radius:0 24px 24px 0;background:#0b3676}
+#vendorLandingPage .kl-journey-photo img{display:block;width:100%;height:100%;min-height:470px;max-height:620px;object-fit:cover;object-position:center 34%;filter:saturate(1.08) contrast(1.02);transform:none}
+@media(max-width:760px){
+ #vendorLandingPage .kl-journey-hero{grid-template-columns:1fr}
+ #vendorLandingPage .kl-journey-copy{padding:32px 22px}
+ #vendorLandingPage .kl-journey-actions{display:grid!important;grid-template-columns:1fr 1fr}
+ #vendorLandingPage .kl-journey-actions .btn{width:100%;min-width:0;padding:12px 10px;font-size:14px}
+ #vendorLandingPage .kl-journey-photo{min-height:300px;border-radius:0 0 20px 20px}
+ #vendorLandingPage .kl-journey-photo img{min-height:300px;max-height:390px;object-position:center 30%}
+}
+
+</style>
