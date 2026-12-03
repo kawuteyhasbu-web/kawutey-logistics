@@ -1234,6 +1234,56 @@ button:focus-visible,.btn:focus-visible,.tab-btn:focus-visible,a:focus-visible{o
 .kl-journey-actions .btn:hover,.kl-journey-bottom .btn:hover,.kl-registration-copy>.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,121,0,.27)}
 @media(prefers-reduced-motion:reduce){.kl-login-choice,.kl-journey-benefits article,.kl-journey-photo img,.kl-registration-visual img,.kl-journey-actions .btn{transition:none!important}.kl-login-choice:hover,.kl-journey-benefits article:hover,.kl-journey-photo:hover img,.kl-registration-visual:hover img,.kl-journey-actions .btn:hover{transform:none}}
 
+
+/* C — approved For Vendors presentation layout */
+#vendorLandingPage.kl-journey-page{max-width:1240px;padding:clamp(10px,1.6vw,22px) 0 34px}
+#vendorLandingPage .kl-journey-hero{grid-template-columns:1.03fr .97fr;min-height:clamp(590px,72vh,760px);border-radius:28px;background:radial-gradient(circle at 12% 12%,rgba(35,111,207,.34),transparent 38%),linear-gradient(120deg,#041a45 0%,#062c69 62%,#0a3d84 100%);box-shadow:0 24px 58px rgba(4,26,67,.22)}
+#vendorLandingPage .kl-journey-copy{padding:clamp(32px,4.2vw,62px);align-self:center}
+#vendorLandingPage .kl-journey-kicker{font-size:.78rem;letter-spacing:.16em;color:#ff941f}
+#vendorLandingPage .kl-journey-copy h2{font-size:clamp(2.65rem,4.8vw,4.8rem);line-height:1.02;letter-spacing:-.055em;margin:20px 0 18px;max-width:640px}
+#vendorLandingPage .kl-journey-copy h2 em{display:inline;color:#ff8a00}
+#vendorLandingPage .kl-journey-copy>p{font-size:clamp(1rem,1.35vw,1.16rem);line-height:1.68;max-width:570px;color:#edf4ff}
+#vendorLandingPage .kl-journey-actions{gap:14px;margin-top:26px}
+#vendorLandingPage .kl-journey-actions .btn{min-height:58px;padding:16px 24px;border-radius:15px;font-weight:850}
+#vendorLandingPage .kl-journey-actions .btn-accent{background:linear-gradient(105deg,#ff7a00,#ff9a19);box-shadow:0 10px 24px rgba(255,122,0,.22)}
+#vendorLandingPage .kl-journey-light{background:#fff;color:#082b68;border:1px solid #fff}
+#vendorLandingPage .kl-journey-proof{display:none}
+#vendorLandingPage .kl-journey-photo{min-height:100%;border-left:8px solid #ff8a00;background:#082b68}
+#vendorLandingPage .kl-journey-photo:before{background:linear-gradient(0deg,rgba(4,22,54,.42),transparent 36%)}
+#vendorLandingPage .kl-journey-photo img{height:100%;min-height:590px;max-height:none;object-fit:cover;object-position:center 34%;transform:none;filter:none}
+#vendorLandingPage .kl-photo-caption{left:auto;right:24px;bottom:24px;width:min(76%,340px);padding:14px 18px;border:1px solid rgba(255,255,255,.35);border-radius:16px;background:rgba(5,31,78,.86);backdrop-filter:blur(8px);text-shadow:none}
+#vendorLandingPage .kl-photo-caption strong{font-size:1.2rem}
+#vendorLandingPage .kl-journey-benefits{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:18px 0 0;padding:20px 12px;border:1px solid #e1e8f1;border-radius:20px;background:#fff;box-shadow:0 12px 28px rgba(8,43,104,.07)}
+#vendorLandingPage .kl-journey-benefits article{display:grid;grid-template-columns:42px 1fr;grid-template-rows:auto auto;column-gap:12px;align-content:center;padding:13px 18px;border:0;border-right:1px solid #e5eaf1;border-radius:0;background:transparent;box-shadow:none}
+#vendorLandingPage .kl-journey-benefits article:last-child{border-right:0}
+#vendorLandingPage .kl-journey-benefits article>b{grid-row:1 / span 2;width:40px;height:40px;margin:0;border-radius:13px;background:#fff0e2;color:#e66b00}
+#vendorLandingPage .kl-journey-benefits h3{align-self:end;margin:0 0 4px;font-size:.98rem;line-height:1.25}
+#vendorLandingPage .kl-journey-benefits p{grid-column:2;margin:0;font-size:.78rem;line-height:1.45}
+#vendorLandingPage .kl-journey-bottom{margin-top:18px}
+@media(max-width:850px){
+ #vendorLandingPage .kl-journey-hero{grid-template-columns:1fr;min-height:0}
+ #vendorLandingPage .kl-journey-copy{padding:34px 30px 28px}
+ #vendorLandingPage .kl-journey-copy h2{font-size:clamp(2.8rem,8vw,4.4rem)}
+ #vendorLandingPage .kl-journey-photo{min-height:360px;border-left:0;border-top:7px solid #ff8a00}
+ #vendorLandingPage .kl-journey-photo img{min-height:360px;max-height:480px;object-position:center 32%}
+ #vendorLandingPage .kl-journey-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #vendorLandingPage .kl-journey-benefits article:nth-child(2){border-right:0}
+}
+@media(max-width:560px){
+ #vendorLandingPage .kl-journey-hero{border-radius:19px}
+ #vendorLandingPage .kl-journey-copy{padding:28px 21px 24px}
+ #vendorLandingPage .kl-journey-copy h2{font-size:clamp(2.45rem,11.5vw,3.35rem)}
+ #vendorLandingPage .kl-journey-copy>p{font-size:.94rem;line-height:1.62}
+ #vendorLandingPage .kl-journey-actions{display:grid;grid-template-columns:1fr;gap:10px}
+ #vendorLandingPage .kl-journey-actions .btn{width:100%;min-height:54px}
+ #vendorLandingPage .kl-journey-photo{min-height:290px}
+ #vendorLandingPage .kl-journey-photo img{min-height:290px;max-height:340px;object-position:center 30%}
+ #vendorLandingPage .kl-photo-caption{left:13px;right:13px;bottom:13px;width:auto;padding:11px 13px}
+ #vendorLandingPage .kl-journey-benefits{grid-template-columns:1fr;padding:8px 12px}
+ #vendorLandingPage .kl-journey-benefits article{border-right:0;border-bottom:1px solid #e5eaf1;padding:13px 8px}
+ #vendorLandingPage .kl-journey-benefits article:last-child{border-bottom:0}
+}
+
 </style>
 <style>
 /* Kawutey Logistics — public portal visual refinement */
